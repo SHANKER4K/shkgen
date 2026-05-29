@@ -1,0 +1,14 @@
+[project]
+name = "shkgen-last"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "kaggle>=2.2.0",
+    "kagglehub>=1.0.1",
+    "kagglesdk>=0.1.25",
+    "numpy>=2.4.4",
+    "pandas>=3.0.3",
+    "streamlit>=1.28.0",
+]
